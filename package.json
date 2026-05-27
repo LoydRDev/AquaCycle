@@ -1,0 +1,14 @@
+{
+  "name": "aquacycle-smart-solutions",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/api",
+    "apps/mobile"
+  ],
+  "scripts": {
+    "api": "npm --workspace apps/api run dev",
+    "mobile": "npm --workspace apps/mobile run start",
+    "check": "npm --workspace apps/api run check && npm --workspace apps/mobile run check"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "AquaCycle Smart Solutions",
+    "slug": "aquacycle-smart-solutions",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#063A43"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aquacycle.mobile"
+    },
+    "android": {
+      "package": "com.aquacycle.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

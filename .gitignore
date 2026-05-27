@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache*/
+.expo/
+dist/
+dist-test/
+.env
+.DS_Store
+*.log
+coverage/
